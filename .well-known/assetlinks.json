@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mysgtamilcalendar.uthira",
+        "sha256_cert_fingerprints": ["4B:2A:46:B5:87:1D:CE:D9:16:E0:2F:EB:6C:9A:9D:48:C3:E4:64:37:98:97:D4:6A:B6:90:87:04:21:66:28:E4"]
+      }
+    }]
